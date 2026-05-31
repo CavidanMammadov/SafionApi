@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="ClassLibrary1/Safion.BL.csproj" />
+  <Project Path="Safion.BL/Safion.BL.csproj" />
   <Project Path="Safion.API/Safion.API.csproj" Id="711af24f-b075-4274-97ad-a219a250f26b" />
   <Project Path="Safion.DAL/Safion.DAL.csproj" Id="e1290b09-e6f2-4708-8cf6-30a27e168d21" />
-  <Project Path="Safion/Safion.Core.csproj" />
+  <Project Path="Safion.Core/Safion.Core.csproj" />
 </Solution>
