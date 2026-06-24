@@ -3,44 +3,464 @@
   "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Safion\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|c:\\users\\user\\source\\repos\\safion\\safion.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|solutionrelative:safion.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.bl\\services\\implements\\essenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|solutionrelative:safion.bl\\services\\implements\\essenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|c:\\users\\user\\source\\repos\\safion\\safion.api\\safion.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|solutionrelative:safion.api\\safion.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.bl\\services\\abstracts\\ipackageoptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|solutionrelative:safion.bl\\services\\abstracts\\ipackageoptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\safion.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\safion.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|c:\\users\\user\\source\\repos\\safion\\safion.api\\profiles\\missionvisionprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|solutionrelative:safion.api\\profiles\\missionvisionprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\safion.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\safion.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.bl\\dtos\\missionvision\\missionvisioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|solutionrelative:safion.bl\\dtos\\missionvision\\missionvisioncreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.bl\\safion.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|solutionrelative:safion.bl\\safion.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\ipackagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\ipackagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.bl\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|solutionrelative:safion.bl\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\irefreshtokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|c:\\users\\user\\source\\repos\\safion\\safion.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|solutionrelative:safion.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|c:\\users\\user\\source\\repos\\safion\\safion.api\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|solutionrelative:safion.api\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|c:\\users\\user\\source\\repos\\safion\\safion.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|solutionrelative:safion.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|c:\\users\\user\\source\\repos\\safion\\safion.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|solutionrelative:safion.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|c:\\users\\user\\source\\repos\\safion\\safion.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|solutionrelative:safion.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Migrations\\20260623195618_AddedAllTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Safion.DAL\\Migrations\\20260623195618_AddedAllTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\packageoptionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\packageoptionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\packageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\packageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.bl\\services\\abstracts\\iriskfactorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|solutionrelative:safion.bl\\services\\abstracts\\iriskfactorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|c:\\users\\user\\source\\repos\\safion\\safion.api\\controllers\\essencecardscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{711AF24F-B075-4274-97AD-A219A250F26B}|Safion.API\\Safion.API.csproj|solutionrelative:safion.api\\controllers\\essencecardscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.bl\\services\\abstracts\\iwhysafionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|solutionrelative:safion.bl\\services\\abstracts\\iwhysafionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\packageoptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\packageoptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\applicationinterestedservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\applicationinterestedservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\packagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\packagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\ipackageoptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\ipackageoptionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\package.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\packageoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\packageoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\essencecardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\essencecardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\essencecardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\essencecardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iapplicationinterestedservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iapplicationinterestedservicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iessencecardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iessencecardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\essencecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\essencecard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\essenceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\essenceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\essencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\essencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iessencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iessencerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\essence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\essence.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\solutionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\solutionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\solutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\solutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\isolutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\isolutionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\solution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\solution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\difficultyconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\difficultyconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\difficultyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\difficultyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\idifficultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\idifficultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\difficulty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\difficulty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\sectorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\sectorconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\sectorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\sectorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\isectorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\isectorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\riskfactorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\riskfactorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\riskfactorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\riskfactorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iriskfactorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iriskfactorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\riskfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\riskfactor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\sector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\sector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\resourceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\resourceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\resourcerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\resourcerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iresourcerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iresourcerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\resource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\condition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\condition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\conditionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\conditionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iconditionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iconditionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\condition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\condition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\advantageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\advantageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\advantagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\advantagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iadvantagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iadvantagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\advantage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\advantage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\programapplymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\programapplymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\programapplymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\programapplymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iprogramapplymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iprogramapplymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\programapplyment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\programapplyment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\programpurposeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\programpurposeconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\programpurposerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\programpurposerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iprogrampurposerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iprogrampurposerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\programpurpose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\programpurpose.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\companyvalueconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\companyvalueconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\companyvaluerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\companyvaluerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\icompanyvaluerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\icompanyvaluerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\companyvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\companyvalue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\approachconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\approachconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\approachrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\approachrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iapproachrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iapproachrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\approach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\approach.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\missionvisionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\missionvisionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\missionvisionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\missionvisionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\imissionvisionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\imissionvisionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iaboutcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iaboutcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\missionvision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\missionvision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\aboutcardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\aboutcardconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\aboutcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\aboutcardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\aboutcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\aboutcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\contactinfoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\contactinfoconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\socialmediaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\socialmediaconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\contactinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\contactinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\socialmediarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\socialmediarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\isocialmediarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\isocialmediarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\icontactinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\icontactinforepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\contactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\contactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\socialmedia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\socialmedia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\whysafionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\whysafionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\whysafionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\whysafionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iwhysafionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iwhysafionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\whysafion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\whysafion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\resultconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\resultconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\resultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\resultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iresultrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\problemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\problemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\context\\safiondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\context\\safiondbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\problemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\problemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\serviceregistration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iproblemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iproblemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\problem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\problem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\landingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\landingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\landingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\landingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\ilandingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\ilandingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\landing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\landing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\applicationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\applicationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\application.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\repositories\\applicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\repositories\\applicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\repositories\\iapplicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\repositories\\iapplicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.bl\\dtos\\applicationinterestedservice\\appintcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC8AA5CA-D508-2BF4-3F02-E59BF2549DC6}|Safion.BL\\Safion.BL.csproj|solutionrelative:safion.bl\\dtos\\applicationinterestedservice\\appintcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|c:\\users\\user\\source\\repos\\safion\\safion.dal\\configuration\\applicationinterestedserviceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1290B09-E6F2-4708-8CF6-30A27E168D21}|Safion.DAL\\Safion.DAL.csproj|solutionrelative:safion.dal\\configuration\\applicationinterestedserviceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|c:\\users\\user\\source\\repos\\safion\\safion.core\\entities\\applicationinterestedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2150EF34-7761-2AB9-6292-C00980FC8AD7}|Safion.Core\\Safion.Core.csproj|solutionrelative:safion.core\\entities\\applicationinterestedservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,7 +470,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 15,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -90,130 +510,1502 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Safion.Core",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Safion.Core.csproj",
-              "RelativeDocumentMoniker": "Safion.Core\\Safion.Core.csproj",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Safion.Core.csproj",
-              "RelativeToolTip": "Safion.Core\\Safion.Core.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-31T08:55:22.874Z",
+              "DocumentIndex": 0,
+              "Title": "EssenceService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Services\\Implements\\EssenceService.cs",
+              "RelativeDocumentMoniker": "Safion.BL\\Services\\Implements\\EssenceService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Services\\Implements\\EssenceService.cs",
+              "RelativeToolTip": "Safion.BL\\Services\\Implements\\EssenceService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:46:47.769Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Safion.API",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Safion.API.csproj",
-              "RelativeDocumentMoniker": "Safion.API\\Safion.API.csproj",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Safion.API.csproj",
-              "RelativeToolTip": "Safion.API\\Safion.API.csproj",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-31T08:51:29.92Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Safion.BL",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Safion.BL.csproj",
-              "RelativeDocumentMoniker": "Safion.BL\\Safion.BL.csproj",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Safion.BL.csproj",
-              "RelativeToolTip": "Safion.BL\\Safion.BL.csproj",
-              "ViewState": "AgIAABkAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-31T08:51:28.744Z",
+              "Title": "IPackageOptionService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Services\\Abstracts\\IPackageOptionService.cs",
+              "RelativeDocumentMoniker": "Safion.BL\\Services\\Abstracts\\IPackageOptionService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Services\\Abstracts\\IPackageOptionService.cs",
+              "RelativeToolTip": "Safion.BL\\Services\\Abstracts\\IPackageOptionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:46:36.095Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Safion.DAL",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Safion.DAL.csproj",
-              "RelativeDocumentMoniker": "Safion.DAL\\Safion.DAL.csproj",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Safion.DAL.csproj",
-              "RelativeToolTip": "Safion.DAL\\Safion.DAL.csproj",
-              "ViewState": "AgIAABEAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-31T08:51:25.187Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "Safion.API\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Properties\\launchSettings.json",
-              "RelativeToolTip": "Safion.API\\Properties\\launchSettings.json",
+              "Title": "MissionVisionProfile.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Profiles\\MissionVisionProfile.cs",
+              "RelativeDocumentMoniker": "Safion.API\\Profiles\\MissionVisionProfile.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Profiles\\MissionVisionProfile.cs",
+              "RelativeToolTip": "Safion.API\\Profiles\\MissionVisionProfile.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-31T08:45:49.902Z",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T18:46:21.894Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ServiceRegistration.cs",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\ServiceRegistration.cs",
-              "RelativeDocumentMoniker": "Safion.API\\ServiceRegistration.cs",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\ServiceRegistration.cs",
-              "RelativeToolTip": "Safion.API\\ServiceRegistration.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "MissionVisionCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\DTOs\\MissionVision\\MissionVisionCreateDto.cs",
+              "RelativeDocumentMoniker": "Safion.BL\\DTOs\\MissionVision\\MissionVisionCreateDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\DTOs\\MissionVision\\MissionVisionCreateDto.cs",
+              "RelativeToolTip": "Safion.BL\\DTOs\\MissionVision\\MissionVisionCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-30T22:02:06.138Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Program.cs",
-              "RelativeDocumentMoniker": "Safion.API\\Program.cs",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Program.cs",
-              "RelativeToolTip": "Safion.API\\Program.cs",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAAD8AAAAsAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-30T22:00:47.787Z",
+              "WhenOpened": "2026-06-24T18:46:11.891Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "ServiceRegistration.cs",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\ServiceRegistration.cs",
-              "RelativeDocumentMoniker": "Safion.BL\\ServiceRegistration.cs",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\ServiceRegistration.cs",
-              "RelativeToolTip": "Safion.BL\\ServiceRegistration.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA6AAAAAAAAAA==",
+              "Title": "IRefreshTokenRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IRefreshTokenRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IRefreshTokenRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IRefreshTokenRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IRefreshTokenRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-30T21:59:54.101Z",
+              "WhenOpened": "2026-06-23T20:05:42.543Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "Safion.API\\appsettings.Development.json",
-              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\appsettings.Development.json",
-              "RelativeToolTip": "Safion.API\\appsettings.Development.json",
+              "DocumentIndex": 6,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\RefreshToken.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\RefreshToken.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\RefreshToken.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-30T21:58:20.622Z"
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T20:05:31.907Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Program.cs",
+              "RelativeDocumentMoniker": "Safion.API\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Program.cs",
+              "RelativeToolTip": "Safion.API\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T19:58:56.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\appsettings.json",
               "RelativeDocumentMoniker": "Safion.API\\appsettings.json",
               "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\appsettings.json",
               "RelativeToolTip": "Safion.API\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-30T21:58:13.465Z"
+              "WhenOpened": "2026-06-23T19:57:07.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260623195618_AddedAllTables.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Migrations\\20260623195618_AddedAllTables.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Migrations\\20260623195618_AddedAllTables.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Migrations\\20260623195618_AddedAllTables.cs",
+              "RelativeToolTip": "Safion.DAL\\Migrations\\20260623195618_AddedAllTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T19:56:18.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IPackageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IPackageRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IPackageRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IPackageRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IPackageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:05:41.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PackageOptionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\PackageOptionConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\PackageOptionConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\PackageOptionConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\PackageOptionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:10:41.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PackageConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\PackageConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\PackageConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\PackageConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\PackageConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:10:26.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IRiskFactorService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Services\\Abstracts\\IRiskFactorService.cs",
+              "RelativeDocumentMoniker": "Safion.BL\\Services\\Abstracts\\IRiskFactorService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Services\\Abstracts\\IRiskFactorService.cs",
+              "RelativeToolTip": "Safion.BL\\Services\\Abstracts\\IRiskFactorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T19:39:13.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EssenceCardsController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Controllers\\EssenceCardsController.cs",
+              "RelativeDocumentMoniker": "Safion.API\\Controllers\\EssenceCardsController.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.API\\Controllers\\EssenceCardsController.cs",
+              "RelativeToolTip": "Safion.API\\Controllers\\EssenceCardsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T19:38:17.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IWhySafionService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Services\\Abstracts\\IWhySafionService.cs",
+              "RelativeDocumentMoniker": "Safion.BL\\Services\\Abstracts\\IWhySafionService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\Services\\Abstracts\\IWhySafionService.cs",
+              "RelativeToolTip": "Safion.BL\\Services\\Abstracts\\IWhySafionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T19:39:47.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PackageOptionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\PackageOptionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\PackageOptionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\PackageOptionRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\PackageOptionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:08:37.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PackageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\PackageRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\PackageRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\PackageRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\PackageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:07:26.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IPackageOptionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IPackageOptionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IPackageOptionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IPackageOptionRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IPackageOptionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:06:24.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Package.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Package.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Package.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Package.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Package.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:04:30.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationInterestedServiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ApplicationInterestedServiceRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ApplicationInterestedServiceRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ApplicationInterestedServiceRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ApplicationInterestedServiceRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBJwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:42:14.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PackageOption.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\PackageOption.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\PackageOption.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\PackageOption.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\PackageOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:04:48.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EssenceCardConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\EssenceCardConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\EssenceCardConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\EssenceCardConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\EssenceCardConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:03:04.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EssenceCardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\EssenceCardRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\EssenceCardRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\EssenceCardRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\EssenceCardRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:01:04.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IEssenceCardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IEssenceCardRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IEssenceCardRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IEssenceCardRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IEssenceCardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T10:00:13.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EssenceCard.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\EssenceCard.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\EssenceCard.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\EssenceCard.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\EssenceCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:59:26.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IApplicationInterestedServiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IApplicationInterestedServiceRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IApplicationInterestedServiceRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IApplicationInterestedServiceRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IApplicationInterestedServiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:41:07.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EssenceConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\EssenceConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\EssenceConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\EssenceConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\EssenceConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:58:31.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EssenceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\EssenceRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\EssenceRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\EssenceRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\EssenceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:55:48.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IEssenceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IEssenceRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IEssenceRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IEssenceRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IEssenceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:55:10.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Essence.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Essence.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Essence.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Essence.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Essence.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:54:12.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SolutionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\SolutionConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\SolutionConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\SolutionConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\SolutionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:52:35.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SolutionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\SolutionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\SolutionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\SolutionRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\SolutionRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBQwBQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:51:25.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ISolutionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ISolutionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\ISolutionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ISolutionRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\ISolutionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:49:54.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Solution.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Solution.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Solution.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Solution.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Solution.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:49:03.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "DifficultyConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\DifficultyConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\DifficultyConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\DifficultyConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\DifficultyConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:47:56.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DifficultyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\DifficultyRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\DifficultyRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\DifficultyRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\DifficultyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:45:38.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IDifficultRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IDifficultRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IDifficultRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IDifficultRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IDifficultRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:36:48.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Difficulty.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Difficulty.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Difficulty.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Difficulty.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Difficulty.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:31:10.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "SectorConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\SectorConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\SectorConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\SectorConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\SectorConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:30:28.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SectorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\SectorRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\SectorRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\SectorRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\SectorRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwBkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:29:08.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ISectorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ISectorRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\ISectorRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ISectorRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\ISectorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:27:35.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RiskFactorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\RiskFactorRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\RiskFactorRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\RiskFactorRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\RiskFactorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:26:18.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "RiskFactorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\RiskFactorRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\RiskFactorRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\RiskFactorRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\RiskFactorRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:24:45.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IRiskFactorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IRiskFactorRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IRiskFactorRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IRiskFactorRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IRiskFactorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:24:06.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "RiskFactor.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\RiskFactor.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\RiskFactor.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\RiskFactor.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\RiskFactor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:23:27.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Sector.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Sector.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Sector.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Sector.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Sector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:22:25.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ResourceConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ResourceConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\ResourceConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ResourceConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\ResourceConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:21:13.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ResourceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ResourceRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ResourceRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ResourceRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ResourceRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:20:00.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "IResourceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IResourceRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IResourceRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IResourceRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IResourceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:18:50.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Resource.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Resource.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Resource.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Resource.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Resource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:15:34.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Condition.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\Condition.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\Condition.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\Condition.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\Condition.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:14:03.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ConditionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ConditionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ConditionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ConditionRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ConditionRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:13:05.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IConditionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IConditionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IConditionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IConditionRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IConditionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:12:01.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Condition.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Condition.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Condition.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Condition.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Condition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T09:09:39.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "AdvantageConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\AdvantageConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\AdvantageConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\AdvantageConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\AdvantageConfiguration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:58:59.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AdvantageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\AdvantageRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\AdvantageRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\AdvantageRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\AdvantageRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBQwBQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:57:30.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IAdvantageRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IAdvantageRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IAdvantageRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IAdvantageRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IAdvantageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:56:23.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Advantage.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Advantage.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Advantage.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Advantage.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Advantage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:55:42.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ProgramApplymentConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ProgramApplymentConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\ProgramApplymentConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ProgramApplymentConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\ProgramApplymentConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:54:39.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ProgramApplymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ProgramApplymentRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ProgramApplymentRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ProgramApplymentRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ProgramApplymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:53:10.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IProgramApplymentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IProgramApplymentRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IProgramApplymentRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IProgramApplymentRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IProgramApplymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:51:41.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ProgramApplyment.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ProgramApplyment.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\ProgramApplyment.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ProgramApplyment.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\ProgramApplyment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:50:57.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ProgramPurposeConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ProgramPurposeConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\ProgramPurposeConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ProgramPurposeConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\ProgramPurposeConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:49:58.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ProgramPurposeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ProgramPurposeRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ProgramPurposeRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ProgramPurposeRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ProgramPurposeRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:48:59.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IProgramPurposeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IProgramPurposeRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IProgramPurposeRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IProgramPurposeRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IProgramPurposeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:47:57.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ProgramPurpose.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\ProgramPurpose.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\ProgramPurpose.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\ProgramPurpose.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\ProgramPurpose.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:46:45.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "CompanyValueConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\CompanyValueConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\CompanyValueConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\CompanyValueConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\CompanyValueConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:45:36.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "CompanyValueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\CompanyValueRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\CompanyValueRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\CompanyValueRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\CompanyValueRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:43:52.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ICompanyValueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ICompanyValueRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\ICompanyValueRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ICompanyValueRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\ICompanyValueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:42:42.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "CompanyValue.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\CompanyValue.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\CompanyValue.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\CompanyValue.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\CompanyValue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:41:53.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ApproachConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ApproachConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\ApproachConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ApproachConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\ApproachConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:40:04.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ApproachRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ApproachRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ApproachRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ApproachRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ApproachRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:38:44.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "IApproachRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IApproachRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IApproachRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IApproachRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IApproachRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:37:08.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Approach.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Approach.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Approach.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Approach.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Approach.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:35:53.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "MissionVisionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\MissionVisionConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\MissionVisionConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\MissionVisionConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\MissionVisionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:35:13.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "MissionVisionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\MissionVisionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\MissionVisionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\MissionVisionRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\MissionVisionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:33:34.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "IMissionVisionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IMissionVisionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IMissionVisionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IMissionVisionRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IMissionVisionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:32:24.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "MissionVision.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\MissionVision.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\MissionVision.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\MissionVision.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\MissionVision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:31:57.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "IAboutCardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IAboutCardRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IAboutCardRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IAboutCardRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IAboutCardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:27:15.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "AboutCardConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\AboutCardConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\AboutCardConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\AboutCardConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\AboutCardConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:29:53.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "AboutCardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\AboutCardRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\AboutCardRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\AboutCardRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\AboutCardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:28:37.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "AboutCard.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\AboutCard.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\AboutCard.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\AboutCard.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\AboutCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:26:35.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "ContactInfoConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ContactInfoConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\ContactInfoConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ContactInfoConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\ContactInfoConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:24:55.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "SocialMediaConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\SocialMediaConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\SocialMediaConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\SocialMediaConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\SocialMediaConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:24:12.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "ContactInfoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ContactInfoRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ContactInfoRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ContactInfoRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ContactInfoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:22:13.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "SocialMediaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\SocialMediaRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\SocialMediaRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\SocialMediaRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\SocialMediaRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:20:36.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "ISocialMediaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ISocialMediaRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\ISocialMediaRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ISocialMediaRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\ISocialMediaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:19:51.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "IContactInfoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IContactInfoRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IContactInfoRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IContactInfoRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IContactInfoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:18:45.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "ContactInfo.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\ContactInfo.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\ContactInfo.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\ContactInfo.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\ContactInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:17:48.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "SocialMedia.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\SocialMedia.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\SocialMedia.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\SocialMedia.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\SocialMedia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:18:20.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "WhySafionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\WhySafionConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\WhySafionConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\WhySafionConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\WhySafionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:16:39.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "WhySafionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\WhySafionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\WhySafionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\WhySafionRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\WhySafionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:15:44.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "IWhySafionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IWhySafionRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IWhySafionRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IWhySafionRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IWhySafionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:15:06.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "WhySafion.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\WhySafion.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\WhySafion.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\WhySafion.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\WhySafion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:14:35.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "ResultConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ResultConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\ResultConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ResultConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\ResultConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:13:45.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "ResultRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ResultRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ResultRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ResultRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ResultRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:10:25.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "IResultRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IResultRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IResultRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IResultRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IResultRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:40.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Result.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Result.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Result.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:09:07.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "ProblemConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ProblemConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\ProblemConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ProblemConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\ProblemConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:08:19.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "ProblemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ProblemRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ProblemRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ProblemRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ProblemRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAwAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:06:26.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "IProblemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IProblemRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IProblemRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IProblemRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IProblemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:05:29.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "Problem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Problem.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Problem.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Problem.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Problem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:05:07.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "ServiceRegistration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\ServiceRegistration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\ServiceRegistration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\ServiceRegistration.cs",
+              "RelativeToolTip": "Safion.DAL\\ServiceRegistration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:48:11.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "SafionDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Context\\SafionDbContext.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Context\\SafionDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Context\\SafionDbContext.cs",
+              "RelativeToolTip": "Safion.DAL\\Context\\SafionDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:48:37.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "LandingConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\LandingConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\LandingConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\LandingConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\LandingConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T08:00:24.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "LandingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\LandingRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\LandingRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\LandingRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\LandingRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:58:37.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "ILandingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ILandingRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\ILandingRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\ILandingRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\ILandingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:57:57.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "Landing.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Landing.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Landing.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Landing.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Landing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:57:20.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "ApplicationConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ApplicationConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\ApplicationConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ApplicationConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\ApplicationConfiguration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwB4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:54:15.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "Application.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Application.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\Application.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\Application.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\Application.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA8wBkAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:18:46.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "ApplicationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ApplicationRepository.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Repositories\\ApplicationRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Repositories\\ApplicationRepository.cs",
+              "RelativeToolTip": "Safion.DAL\\Repositories\\ApplicationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:52:57.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "IApplicationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IApplicationRepository.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Repositories\\IApplicationRepository.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Repositories\\IApplicationRepository.cs",
+              "RelativeToolTip": "Safion.Core\\Repositories\\IApplicationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:51:23.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "AppIntCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\DTOs\\ApplicationInterestedService\\AppIntCreateDto.cs",
+              "RelativeDocumentMoniker": "Safion.BL\\DTOs\\ApplicationInterestedService\\AppIntCreateDto.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.BL\\DTOs\\ApplicationInterestedService\\AppIntCreateDto.cs",
+              "RelativeToolTip": "Safion.BL\\DTOs\\ApplicationInterestedService\\AppIntCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:50:34.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "ApplicationInterestedServiceConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ApplicationInterestedServiceConfiguration.cs",
+              "RelativeDocumentMoniker": "Safion.DAL\\Configuration\\ApplicationInterestedServiceConfiguration.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.DAL\\Configuration\\ApplicationInterestedServiceConfiguration.cs",
+              "RelativeToolTip": "Safion.DAL\\Configuration\\ApplicationInterestedServiceConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:46:13.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "ApplicationInterestedService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\ApplicationInterestedService.cs",
+              "RelativeDocumentMoniker": "Safion.Core\\Entities\\ApplicationInterestedService.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Safion\\Safion.Core\\Entities\\ApplicationInterestedService.cs",
+              "RelativeToolTip": "Safion.Core\\Entities\\ApplicationInterestedService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T07:34:20.293Z",
+              "EditorCaption": ""
             }
           ]
         }
